@@ -746,7 +746,7 @@ class DataObjectDocumentTest extends SearchServiceTest
             $dataObject->write();
             $published = $dataObject->publishRecursive();
             $this->assertTrue($published);
-            $dataObject->flushCache();
+            $dataObject->onFlushCache();
             $doc = DataObjectDocument::create($dataObject);
 
             $indexer = new Indexer([$doc]);

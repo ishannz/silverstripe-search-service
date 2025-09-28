@@ -5,6 +5,7 @@ namespace SilverStripe\SearchService\Tests\Service;
 use SilverStripe\Control\Controller;
 use SilverStripe\Core\Config\Config;
 use SilverStripe\Dev\SapphireTest;
+use SilverStripe\Model\ModelData;
 use SilverStripe\SearchService\Schema\Field;
 use SilverStripe\SearchService\Service\IndexConfiguration;
 use SilverStripe\SearchService\Tests\Fake\DataObjectFake;
@@ -14,7 +15,6 @@ use SilverStripe\SearchService\Tests\Fake\DocumentFake;
 use SilverStripe\SearchService\Tests\Fake\FakeFetcher;
 use SilverStripe\SearchService\Tests\Fake\ServiceFake;
 use SilverStripe\Security\Member;
-use SilverStripe\View\ViewableData;
 
 class IndexConfigurationTest extends SapphireTest
 {

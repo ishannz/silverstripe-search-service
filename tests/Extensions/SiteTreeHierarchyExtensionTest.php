@@ -4,7 +4,7 @@ namespace SilverStripe\SearchService\Tests\Extensions;
 
 use Page;
 use SilverStripe\Dev\SapphireTest;
-use SilverStripe\ORM\ArrayList;
+use SilverStripe\Model\List\ArrayList;
 use SilverStripe\SearchService\DataObject\DataObjectDocument;
 use SilverStripe\SearchService\Extensions\SiteTreeHierarchyExtension;
 

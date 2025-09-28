@@ -6,10 +6,11 @@ use Exception;
 use InvalidArgumentException;
 use LogicException;
 use SilverStripe\Core\Config\Configurable;
+use SilverStripe\Core\ArrayLib;
 use SilverStripe\Core\Extensible;
 use SilverStripe\Core\Injector\Injectable;
 use SilverStripe\Core\Injector\Injector;
-use SilverStripe\ORM\ArrayLib;
+use SilverStripe\Model\ModelData;
 use SilverStripe\ORM\DataList;
 use SilverStripe\ORM\DataObject;
 use SilverStripe\ORM\DataObjectSchema;
@@ -38,7 +39,6 @@ use SilverStripe\SearchService\Service\Traits\ConfigurationAware;
 use SilverStripe\SearchService\Service\Traits\ServiceAware;
 use SilverStripe\Security\Member;
 use SilverStripe\Versioned\Versioned;
-use SilverStripe\View\ViewableData;
 
 class DataObjectDocument implements
     DocumentInterface,

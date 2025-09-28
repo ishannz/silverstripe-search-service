@@ -2,7 +2,7 @@
 
 namespace SilverStripe\SearchService\Admin;
 
-use SilverStripe\View\ViewableData;
+use SilverStripe\Model\ModelData;
 
 /**
  * @property string $IndexName

@@ -5,11 +5,11 @@ namespace SilverStripe\SearchService\Extensions;
 use Exception;
 use SilverStripe\CMS\Model\SiteTree;
 use SilverStripe\Core\Config\Configurable;
+use SilverStripe\Core\Extension;
 use SilverStripe\Core\Injector\Injectable;
 use SilverStripe\Forms\CheckboxField;
 use SilverStripe\Forms\FieldList;
 use SilverStripe\Forms\ReadonlyField;
-use SilverStripe\ORM\DataExtension;
 use SilverStripe\ORM\DataObject;
 use SilverStripe\SearchService\DataObject\DataObjectBatchProcessor;
 use SilverStripe\SearchService\DataObject\DataObjectDocument;
@@ -28,7 +28,7 @@ use Throwable;
  * @property DataObject|SearchServiceExtension $owner
  * @property string $SearchIndexed
  */
-class SearchServiceExtension extends DataExtension
+class SearchServiceExtension extends Extension
 {
 
     use Configurable;
@@ -110,7 +110,7 @@ class SearchServiceExtension extends DataExtension
      *
      * @throws IndexingServiceException
      */
-    public function requireDefaultRecords(): void
+    public function onRequireDefaultRecords(): void
     {
         // Wrap this in a try-catch so that dev/build can continue (with warnings) when no service has been set
         try {
